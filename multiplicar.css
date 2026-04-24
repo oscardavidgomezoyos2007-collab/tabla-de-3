@@ -1,0 +1,119 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #f4f7fb;
+    color: #1f2d3d;
+}
+
+/* HEADER */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background: #0a3d62;
+    color: white;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.btn-primary {
+    background: #1e90ff;
+    border: none;
+    padding: 10px 18px;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background: #0c7cd5;
+}
+
+/* MAIN */
+.main {
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+/* CARD */
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    width: 100%;
+    max-width: 500px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.card h1 {
+    margin-bottom: 5px;
+    font-size: 24px;
+}
+
+.subtitulo {
+    color: #6c757d;
+    margin-bottom: 20px;
+}
+
+/* TABLA */
+.tabla {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.fila {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 15px;
+    background: #f8fafc;
+    border-radius: 8px;
+    font-weight: 500;
+    transition: 0.2s;
+}
+
+.fila:hover {
+    background: #e6f0ff;
+}
+
+.fila span {
+    font-weight: bold;
+    color: #0a3d62;
+}
+
+/* FOOTER */
+.footer {
+    text-align: center;
+    padding: 15px;
+    font-size: 14px;
+    color: #888;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+    .header {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .card {
+        padding: 20px;
+    }
+
+    .fila {
+        font-size: 14px;
+    }
+}
